@@ -1,0 +1,6 @@
+{
+  "appId": "ru.krasnoyarsk.cossacks",
+  "appName": "Казачий рубеж",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
